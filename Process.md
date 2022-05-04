@@ -1,16 +1,17 @@
 BIOS Setup on Windows
-* NOt needed I am on the Mac M1 -
+* NOt needed ,Mac M1 os-
 
 Check Windows Version - >= 10
-* NOt needed I am on the Mac M1 -
+* NOt needed , Mac M1 os -
 
 Application Setup
-* NOt needed I am on the Mac M1 -
+* NOt needed ,Mac M1 os -
 HyperV & WSL Setup1. 
-* NOt needed I am on the Mac M1 -
+* NOt needed , Mac M1 -
 Docker Desktop
 
-* Re installed again and again 3-4 time it is showing the same  , image Attached 
+* Re installed again and again 3-4 time it is showing the same 
+ , image Attached 
 <img width="678" alt="Screenshot 2022-05-04 at 5 39 34 PM" src="https://user-images.githubusercontent.com/102589729/166678515-46ee15df-1f01-4a5e-a9a4-f1cc953810bf.png">
 
 error shown - 
