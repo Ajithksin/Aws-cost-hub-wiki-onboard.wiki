@@ -25,8 +25,9 @@
 
 <img width="577" alt="Screenshot 2022-05-05 at 12 55 35 AM" src="https://user-images.githubusercontent.com/102589729/166810823-af70b245-e793-4b6b-a9b3-b37c9d2d9841.png">
 
-* error message 
-Command failed: /private/var/folders/ff/dvmhfksd0ylgj3bx1_6kl2g40000gn/T/AppTranslocation/08F358ED-4D8C-4764-A57D-748005795332/d/Visual Studio Code.app/Contents/MacOS/Electron /Users/ajitkumar/.vscode/extensions/ms-vscode-remote.remote-containers-0.231.6/dist/spec-node/devContainersSpecCLI.js up --container-data-folder .vscode-server/data/Machine --container-system-data-folder /var/vscode-server --workspace-folder /Users/ajitkumar/aws-cost-hub --workspace-mount-consistency cached --id-label vsch.local.folder=/Users/ajitkumar/aws-cost-hub --id-label vsch.quality=stable --log-level debug --config /Users/ajitkumar/aws-cost-hub/.devcontainer/devcontainer.json --mount type=volume,source=vscode,target=/vscode,external=true --skip-post-create --update-remote-user-uid-default on --mount-workspace-git-root true
+##### error message---
+ 
+ Command failed: /private/var/folders/ff/dvmhfksd0ylgj3bx1_6kl2g40000gn/T/AppTranslocation/08F358ED-4D8C-4764-A57D-748005795332/d/Visual Studio Code.app/Contents/MacOS/Electron /Users/ajitkumar/.vscode/extensions/ms-vscode-remote.remote-containers-0.231.6/dist/spec-node/devContainersSpecCLI.js up --container-data-folder .vscode-server/data/Machine --container-system-data-folder /var/vscode-server --workspace-folder /Users/ajitkumar/aws-cost-hub --workspace-mount-consistency cached --id-label vsch.local.folder=/Users/ajitkumar/aws-cost-hub --id-label vsch.quality=stable --log-level debug --config /Users/ajitkumar/aws-cost-hub/.devcontainer/devcontainer.json --mount type=volume,source=vscode,target=/vscode,external=true --skip-post-create --update-remote-user-uid-default on --mount-workspace-git-root true
 
 
 
