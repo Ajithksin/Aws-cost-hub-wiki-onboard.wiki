@@ -9,8 +9,10 @@ Application Setup
 HyperV & WSL Setup1. 
 * NOt needed , Mac M1 -
 Docker Desktop
+* installed docker apple chip 
+  link I have followed - https://docs.docker.com/desktop/mac/apple-silicon/
 
-* Re installed again and again 3-4 time it is showing the same 
+* Re installed docker again and again 3-4 time it is showing the same 
  , image Attached 
 <img width="678" alt="Screenshot 2022-05-04 at 5 39 34 PM" src="https://user-images.githubusercontent.com/102589729/166678515-46ee15df-1f01-4a5e-a9a4-f1cc953810bf.png">
 
