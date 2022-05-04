@@ -6,7 +6,7 @@
 
 ## Application Setup
 * NOt needed ,Mac M1 os -
-HyperV & WSL Setup1. 
+## HyperV & WSL Setup1. 
 * NOt needed , Mac M1 -
 
 ## Docker Desktop
