@@ -1,4 +1,4 @@
-# BIOS Setup on Windows
+## BIOS Setup on Windows
 * NOt needed ,Mac M1 os-
 
 ## Check Windows Version - >= 10
