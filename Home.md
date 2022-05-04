@@ -1,6 +1,6 @@
 AWS Error Wiki 
 
-* BIOS Setup on Windows
+* BIOS Setup on Windows 
 * Check Windows Version - >= 10
 * Application Setup
 * HyperV & WSL Setup
